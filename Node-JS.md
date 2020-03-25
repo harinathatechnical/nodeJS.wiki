@@ -15,6 +15,7 @@ What is node JS ?
 * Real time Servers
 * API's fronting NoSQL DB
 * Command line utilities
+* Build Tooling
 
 
 Node js is a single threaded. Single thread runs through a queue of events.
